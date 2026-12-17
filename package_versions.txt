@@ -176,7 +176,7 @@ readline                        8.3.3-r1          apk
 scanelf                         1.3.9-r1          apk       
 shadow                          4.20.4-r0         apk       
 skalibs-libs                    2.15.0.0-r0       apk       
-sqlite-libs                     3.54.1-r0         apk       
+sqlite-libs                     3.54.1-r1         apk       
 ssl_client                      1.37.0-r32        apk       
 tiff                            4.7.2-r0          apk       
 tzdata                          2026f-r0          apk       
